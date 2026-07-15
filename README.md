@@ -1,0 +1,1 @@
+Presents hiring trends, tenure, and historical employee data to support workforce planning and HR analysis.
